@@ -6,6 +6,8 @@
 
 - Can I buy Leela merchandise?
 
+Kingcrusher (Tryfon Gavriel) sells some Lc0 T-shirts here: https://teespring.com/stores/kingscrusher. Note: The money does not go to the Leela community. 
+
 - Why is Leelas endgame so bad ?
 
 - What plans do you have for the coming year?
