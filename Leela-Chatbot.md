@@ -16,7 +16,9 @@ A FAWN PAWN is a pawn on the 6th rank blockaded by an enemy pawn on the 7th rank
 
 - How is leela different from stockfish
 
-- What is lr drop? Learning Rate (lr) is the speed at which Leela learns  from new positions. A large lr means that Leela learns quickly, but  her neural network never reaches the optimal net, and keeps hovering around it (an effect known as "chatter"). When Leela's network is close to optimal, reducing the learning rate (lr drop) reduces the chatter, and so enable's Leela's network to improve further.
+- What is lr drop? 
+
+Learning Rate (lr) is the speed at which Leela learns  from new positions. A large lr means that Leela learns quickly, but  her neural network never reaches the optimal net, and keeps hovering around it (an effect known as "chatter"). When Leela's network is close to optimal, reducing the learning rate (lr drop) reduces the chatter, and so enable's Leela's network to improve further.
 
 - What is the difference between test x and test y?
 
